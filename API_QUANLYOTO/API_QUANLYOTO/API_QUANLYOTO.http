@@ -1,0 +1,6 @@
+@API_QUANLYOTO_HostAddress = http://localhost:5194
+
+GET {{API_QUANLYOTO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
